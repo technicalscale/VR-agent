@@ -1,0 +1,13 @@
+{
+  "name": "ai-training-plan-agent",
+  "version": "1.0.0",
+  "description": "AI agent that generates structured job training plans from plain English descriptions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
